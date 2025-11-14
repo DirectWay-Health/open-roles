@@ -77,7 +77,7 @@ We're building a world-class engineering and product team to deliver on this vis
 
 ## How to Apply
 
-**Note: We are not accepting candidates from agencies or recruiters. Direct applications only.**
+**Note: We are not accepting candidates from staffing agencies or recruiters. Direct applications only.**
 **Current job positions are available for US candidates only!**
 
 Interested in joining our team? Please send your resume to **[jobs@directwayhealth.com](mailto:jobs@directwayhealth.com)**.
